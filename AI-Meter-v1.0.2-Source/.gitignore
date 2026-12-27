@@ -1,0 +1,32 @@
+# Build generated files
+AI-Meter.exe
+Bridge.exe
+Bridge-test.exe
+*.pdb
+error.log
+dist/
+build/
+target/
+node_modules/
+__pycache__/
+# Local private data
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+credentials/
+secrets/
+user-data/
+preferences.json
+gemini.json
+gemini-host.json
+claude-limits.json
+claude-session
+enabled
+# OS/editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

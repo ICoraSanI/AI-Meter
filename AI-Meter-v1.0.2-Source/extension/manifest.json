@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "AI Meter for Gemini",
+  "version": "1.0.2",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsT1qtyHiBcghJwpPAmDdTBalJa6WzOH7hjdSkOhpB0NYFAU0rL0lj6BAHNFJg+KhldJdGdb/GkSnXismfq3ZOrzG+acYXqrcu+2CJGvH71Mf9RloRhjZU9ZECzjkiNQ/EMh+gKjrPZYDh4dSbyGwHUe9R1jRn85/Ik4iTjCXdRMdrFL0ozvPCBlBdqk8A8bX3HX7iTOTDxf/Ed7kJ6SCOd2/HvlxXiHp3pOtTCBNQ2eN8QQ/z74yVSHklJ/9NsHiqqNMJkq0eNZPlYwwr4S4Z9Kc7RZcxATHTlm/ZqGuJO/ZVCZKJF3FYVK8HcodaQ0dxRs/n/QkyrIunyjyFGNqlwIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "limits.js"
+      ]
+    }
+  ],
+  "icons": {
+    "48": "icon48.png",
+    "16": "icon16.png",
+    "128": "icon128.png",
+    "32": "icon32.png"
+  }
+}

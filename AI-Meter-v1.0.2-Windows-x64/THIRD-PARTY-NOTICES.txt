@@ -1,0 +1,8 @@
+AI Meter includes the Microsoft WebView2 SDK redistributable runtime-loading
+components, version 1.0.2365.46. Copyright Microsoft Corporation.
+Microsoft.Web.WebView2.Core.dll, Microsoft.Web.WebView2.WinForms.dll and
+WebView2Loader.dll are the original Microsoft-signed binaries matching this build.
+Microsoft WebView2 distribution guide:
+https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution
+WebView2 Evergreen Runtime is installed separately if it is not already present.
+Provider names and marks belong to their respective owners.

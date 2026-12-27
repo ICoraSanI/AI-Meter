@@ -1,0 +1,38 @@
+AI Meter v1.0.2 for Windows x64
+==============================
+
+QUICK START (portable)
+1. Extract the entire ZIP into a permanent folder.
+2. Double-click AI-Meter.exe. Do not start it inside the ZIP.
+3. Choose Manage accounts and follow the instructions in README.md.
+
+OPTIONAL INSTALL
+For a normal Start menu shortcut, download and run the separate AI-Meter-Setup-v1.0.2-x64.exe.
+The installer asks before copying this folder to your user's LocalAppData
+Programs folder. No administrator access is required. It does not configure
+startup, connect accounts, or automatically launch AI Meter.
+If updating an existing copy, exit AI Meter and disconnect Gemini and turn off
+Start with Windows in the old copy before moving it. Then reconnect in the new
+copy and reload the extension from the installed extension folder.
+
+REQUIREMENTS
+- Windows 10 or 11 x64, with a supported .NET Framework 4.x installation
+  (4.8 or later recommended).
+- Microsoft Edge WebView2 Evergreen Runtime; commonly installed on Windows.
+  If missing, download the official runtime from:
+  https://developer.microsoft.com/microsoft-edge/webview2/
+- Office, Rust, Node.js and development tools are not required to run the app.
+- Provider-specific requirements are in README.md (Codex desktop/CLI,
+  Claude Code, and the Gemini extension for Chrome/Edge).
+- Internet and provider account access are needed for live usage.
+- The app executable is unsigned. No certificate/signature is supplied.
+
+Keep Bridge.exe, the three WebView2 DLLs and extension folder next to AI-Meter.exe.
+The HTML file alone is a preview and does not connect to accounts.
+
+Uninstall: disconnect Gemini, disable Start with Windows, exit AI Meter, then
+remove the installed app folder and the AI Meter Start menu shortcut. Account
+data and settings are stored separately under %LOCALAPPDATA%\AI Meter\1.1.
+
+See README.md for provider limitations, data handling and configuration.
+
