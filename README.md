@@ -17,7 +17,7 @@ The screenshots use sample readings. The three providers have separate allowance
 
 ## Quick start
 
-1. Save `AIMeter-1.6.exe` in a permanent folder on a Windows x64 PC. The portable app needs no Rust installation. The distributed EXE is unsigned. Use a copy from a source you trust or build it yourself.
+1. Save `AIMeter-1.0.exe` in a permanent folder on a Windows x64 PC. The portable app needs no Rust installation. The distributed EXE is unsigned. Use a copy from a source you trust or build it yourself.
 2. Double-click the EXE. The first screen is **Settings**. Leave **Monitor Dot** off for usage tracking alone. The Dot name and email can both stay blank.
 3. Choose **Save settings**. To get GPT limits, install the Microsoft Store ChatGPT package and choose **Sign in with ChatGPT**. Finish sign-in through OpenAI within three minutes. The browser and ChatGPT window can close once the account is linked.
 4. For Claude or Gemini, choose **Sign in** on the provider card. Each provider uses its own browser login. Follow the [browser setup](#sign-in-to-claude-and-gemini) below. No OpenAI login is required for these two cards.
@@ -26,7 +26,7 @@ The screenshots use sample readings. The three providers have separate allowance
 ## Upgrade from GPT Meter or Dot Meter
 
 1. In the previous version, turn off **Start with Windows** if enabled, save and choose **Quit** from the tray. This prevents two versions launching together. Keep the existing profile.
-2. Run `AIMeter-1.6.exe`. The app looks for `profile.json` under `%LOCALAPPDATA%` starting with `AIMeter`, `GPTMeter`, then `DotMeter`. It uses the first existing profile in place, including its account directory. It does not merge folders. New profiles use `AIMeter`.
+2. Run `AIMeter-1.0.exe`. The app looks for `profile.json` under `%LOCALAPPDATA%` starting with `AIMeter`, `GPTMeter`, then `DotMeter`. It uses the first existing profile in place, including its account directory. It does not merge folders. New profiles use `AIMeter`.
 3. Verify your monitoring and tray choices. If needed, enable startup in AI Meter and update the executable path in Claude Code. Sign in again if the account service requests it.
 4. An existing GPT Meter or Dot Meter widget can continue receiving updates. To use the new widget name, leave **WinRust bar** checked, save and open the WinRust search card once. Once the new line appears, remove the old widget if desired.
 
@@ -64,7 +64,7 @@ The account email in Settings applies only to GPT. For Claude and Gemini, confir
 {
   "statusLine": {
     "type": "command",
-    "command": "C:/Tools/AIMeter-1.6.exe --claude-status"
+    "command": "C:/Tools/AIMeter-1.0.exe --claude-status"
   }
 }
 ```
@@ -172,7 +172,7 @@ GPT sign-in and limit checks use the installed OpenAI service. Browser checks an
 
 ### 1. Release the Windows companion
 
-1. Extract `AIMeter-1.6-Source.zip`. [Create a public GitHub repository](https://github.com/new) called `AIMeter` under `ICoraSanI`. If you change the owner or repository name, update the release links, widget author and submission files before building.
+1. Extract `AIMeter-1.0-Source.zip`. [Create a public GitHub repository](https://github.com/new) called `AIMeter` under `ICoraSanI`. If you change the owner or repository name, update the release links, widget author and submission files before building.
 2. Upload the **contents** of the extracted folder. Check that `Cargo.toml`, `README.md`, `ai-meter.rhai` and `src` are at the repository root. Include hidden files such as `.github` for the Windows build workflow. Keep profiles and credentials off GitHub.
 3. On the repository page, go to **Releases** and create a release. Create tag `v1.6.0`, attach `AIMeter-1.6.exe` as a release asset and publish. Test the [release link](https://github.com/ICoraSanI/AIMeter/releases) while signed out. The supplied Windows executable is unsigned.
 
